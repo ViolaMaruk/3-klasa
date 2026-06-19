@@ -147,36 +147,85 @@
 
         const sectionsData = [
             {
-                title: "Blok 1: Kolejność działań",
-                theory: "<b>Ważne na konkursie:</b> Zawsze pilnuj pierwszeństwa działań! Najpierw nawiasy, potem mnożenie i dzielenie (od lewej do prawej), na końcu dodawanie i odejmowanie.",
+                title: "Blok 1: Szybkie odejmowanie – Poziom 1 (Łatwy start)",
+                theory: "<b>Wskazówka:</b> W tych przykładach odejmujesz końcówki 7, 8, 9. Spróbuj zaokrąglić odejmowaną liczbę w górę do pełnej dziesiątki, a potem dodaj z powrotem to, co zostało zabrane za dużo!",
                 tasks: [
-                    { id: 1, text: "Oblicz: 18 + 4 * 3 =", hint: "Najpierw wykonaj mnożenie: 4 * 3, a potem dodaj wynik do 18.", answers: ["30"] },
-                    { id: 2, text: "Oblicz: (42 - 12) : 5 =", hint: "Zacznij od działania w nawiasie: 42 - 12. Otrzymany wynik podziel przez 5.", answers: ["6"] },
-                    { id: 3, text: "Oblicz: 24 : 4 * 2 =", hint: "Dzielenie i mnożenie wykonujemy po kolei od lewej do prawej: najpierw 24 : 4, a wynik pomnóż przez 2.", answers: ["12"] },
-                    { id: 4, text: "Oblicz: 35 - 3 * 6 + 10 =", hint: "Zacznij od mnożenia 3 * 6. Następnie wykonaj odejmowanie od 35 i na końcu dodaj 10.", answers: ["27"] },
-                    { id: 5, text: "Oblicz: 50 - (15 + 9) : 3 =", hint: "Najpierw oblicz sumę w nawiasie (15 + 9). Wynik podziel przez 3, a na samym końcu odejmij to od 50.", answers: ["42"] }
+                    { id: 1, text: "Oblicz: 42 - 19 =", hint: "Odejmij 20 (42 - 20 = 22), a potem dodaj 1, bo zabrałeś o jeden za dużo.", answers: ["23"] },
+                    { id: 2, text: "Oblicz: 63 - 28 =", hint: "Zwiększ obie liczby o 2: zamień na łatwiejszy przykład 65 - 30.", answers: ["35"] },
+                    { id: 3, text: "Oblicz: 51 - 39 =", hint: "Odejmij 40 (51 - 40 = 11) i dodaj z powrotem 1.", answers: ["12"] },
+                    { id: 4, text: "Oblicz: 84 - 47 =", hint: "Odejmij najpierw 40, a od wyniku odejmij jeszcze 7.", answers: ["37"] },
+                    { id: 5, text: "Oblicz: 75 - 29 =", hint: "Łatwiej odjąć pełne 30, a na końcu dodać 1.", answers: ["46"] },
+                    { id: 6, text: "Oblicz: 33 - 18 =", hint: "Zwiększ obie liczby o 2, czyli wykonaj działanie 35 - 30.", answers: ["15"] }
                 ]
             },
             {
-                title: "Blok 2: Zadania tekstowe – „Ile zostało w portfelu?”",
-                theory: "<b>Ważne na konkursie:</b> W tych zadaniach najpierw musisz policzyć, ile łącznie pieniędzy miało dziecko w swoich monetach (np. 4 dwuzłotówki to 4 * 2 zł). Następnie od tej całej sumy odejmij koszt zakupu.",
+                title: "Blok 2: Szybkie odejmowanie – Poziom 2 (Uważny krok)",
+                theory: "<b>Wskazówka:</b> Rozbijaj odejmowaną liczbę na pełne dziesiątki i jedności albo rozmień jedną dziesiątkę w pierwszej liczbie.",
                 tasks: [
-                    { id: 6, text: "Janek miał w portfelu cztery dwuzłotówki i dwie pięciozłotówki. W sklepie papierniczym kupił notes za 7 złotych. Ile pieniędzy zostało Jankowi? (Podaj samą liczbę)", hint: "Policz pieniądze Janka: (4 * 2 zł) + (2 * 5 zł) = 8 + 10 = 18 zł. Teraz odejmij koszt notesu (7 zł).", answers: ["11"] },
-                    { id: 7, text: "Ania miała cztery pięciozłotówki i trzy dwuzłotówki. Kupiła bilet do kina za 15 złotych. Ile pieniędzy zostało jej w portfelu? (Podaj samą liczbę)", hint: "Policz budżet Ani: (4 * 5 zł) + (3 * 2 zł) = 20 + 6 = 26 zł. Odejmij od tego cenę biletu (15 zł).", answers: ["11"] },
-                    { id: 8, text: "Tata dał Oli pieniądze na drobne wydatki. Dziewczynka miała w kieszeni pięć dwuzłotwówek i jedną pięciozłotówkę. Kupiła lodową gałkę za 6 złotych. Ile pieniędzy jej zostało? (Podaj samą liczbę)", hint: "Policz ile Ola miała ze sobą: (5 * 2 zł) + 5 zł = 10 + 5 = 15 zł. Odejmij koszt loda (6 zł).", answers: ["9"] },
-                    { id: 9, text: "Bartek miał w skarbonce trzy dwuzłotówki i cztery pięciozłotówki. Wyciągnął z niej pieniądze i kupił zabawkę za 18 złotych. Ile pieniędzy zostało Bartkowi? (Podaj samą liczbę)", hint: "Oblicz oszczędności Bartka: (3 * 2 zł) + (4 * 5 zł) = 6 + 20 = 26 zł. Odejmij koszt zabawki (18 zł).", answers: ["8"] },
-                    { id: 10, text: "Zosia miała w portfelu sześć dwuzłotówek i dwie pięciozłotówki. Za pyszne bułeczki w piekarni zapłaciła 11 złotych. Ile pieniędzy zostało Zosi w portfelu? (Podaj samą liczbę)", hint: "Oblicz fundusze Zosi: (6 * 2 zł) + (2 * 5 zł) = 12 + 10 = 22 zł. Odejmij kwotę zapłaconą w piekarni (11 zł).", answers: ["11"] }
+                    { id: 7, text: "Oblicz: 52 - 24 =", hint: "Odejmij najpierw 20 (52 - 20 = 32), a od tego odejmij jeszcze 4.", answers: ["28"] },
+                    { id: 8, text: "Oblicz: 73 - 35 =", hint: "Rozbij 73 na 60 i 13, a 35 na 30 i 5. Odejmij dziesiątki od dziesiątek, jedności od jedności.", answers: ["38"] },
+                    { id: 9, text: "Oblicz: 94 - 56 =", hint: "Odejmij 50 (94 - 50 = 44) i od tego odejmij jeszcze 6.", answers: ["38"] },
+                    { id: 10, text: "Oblicz: 61 - 25 =", hint: "Dodaj do obu liczb po 5, żeby ułatwić rachunek: 66 - 30.", answers: ["36"] },
+                    { id: 11, text: "Oblicz: 43 - 16 =", hint: "Odejmij 10 (43 - 10 = 33), a potem 33 - 6.", answers: ["27"] },
+                    { id: 12, text: "Oblicz: 82 - 44 =", hint: "Odejmij najpierw 40, a od wyniku (42) odejmij 4.", answers: ["38"] },
+                    { id: 13, text: "Oblicz: 54 - 25 =", hint: "Pomyśl: 25 + 25 to 50, a do 54 brakuje jeszcze...", answers: ["29"] }
                 ]
             },
             {
-                title: "Blok 3: Szybkie odejmowanie",
-                theory: "<b>Ważne na konkursie:</b> Rozwiązuj te przykłady uważnie. Jeśli odejmujesz w pamięci lub na kartce, pamiętaj o poprawnym rozmienianiu dziesiątek (np. w 52 - 17, najpierw możesz odjąć 10, a potem 7).",
+                title: "Blok 3: Szybkie odejmowanie – Poziom 3 (Mistrzowski poziom)",
+                theory: "<b>Wskazówka:</b> Uwaga na pułapki! Pamiętaj, że nie wolno odejmować mniejszej cyfry od większej na odwrót w jednościach. Użyj metody skoków na osi liczbowej.",
                 tasks: [
-                    { id: 11, text: "Oblicz: 52 - 17 =", hint: "Możesz rozpisać to jako: 52 - 10 = 42, a potem 42 - 7.", answers: ["35"] },
-                    { id: 12, text: "Oblicz: 74 - 38 =", hint: "Odejmij najpierw 30 (74 - 30 = 44), a potem odejmij pozostałe 8.", answers: ["36"] },
-                    { id: 13, text: "Oblicz: 41 - 25 =", hint: "Pomyśl: ile brakuje od 25 do 41? Od 25 do 40 jest 15, i jeszcze 1 daje...", answers: ["16"] },
-                    { id: 14, text: "Oblicz: 63 - 46 =", hint: "W słupku: od 3 nie odejmiesz 6, pożycz dziesiątkę od 6. Masz wtedy 13 - 6.", answers: ["17"] },
-                    { id: 15, text: "Oblicz: 95 - 59 =", hint: "Zauważ, że to cyfry zamienione miejscami. Możesz odjąć w słupku pożyczając od dziewiątki.", answers: ["36"] }
+                    { id: 14, text: "Oblicz: 91 - 43 =", hint: "Skacz od 43 do 50 (7), potem do 90 (40) i do 91 (1). Suma skoków: 7 + 40 + 1.", answers: ["48"] },
+                    { id: 15, text: "Oblicz: 62 - 34 =", hint: "Rozmień dziesiątkę: zamień 62 na 50 i 12, po czym odejmij 34.", answers: ["28"] },
+                    { id: 16, text: "Oblicz: 74 - 45 =", hint: "Odejmij najpierw 40, a od wyniku (34) odejmij 5.", answers: ["29"] },
+                    { id: 17, text: "Oblicz: 83 - 54 =", hint: "Dodaj do obu liczb po 6, otrzymasz super łatwe działanie: 89 - 60.", answers: ["29"] },
+                    { id: 18, text: "Oblicz: 51 - 23 =", hint: "Odejmij najpierw 20 (31), a potem cofnij się o 3.", answers: ["28"] },
+                    { id: 19, text: "Oblicz: 92 - 63 =", hint: "Skacz od 63 do 70 (7), potem do 90 (20) i do 92 (2).", answers: ["29"] },
+                    { id: 20, text: "Oblicz: 31 - 12 =", hint: "Zmniejsz obie liczby o 2: oblicz 29 - 10.", answers: ["19"] }
+                ]
+            },
+            {
+                title: "Blok 4: Zadania tekstowe – Zwierzęta i natura",
+                theory: "<b>Wskazówka:</b> Przeczytaj uważnie treść zadania. Zapisz działanie w pamięci i wpisz sam wynik (liczbę).",
+                tasks: [
+                    { id: 21, text: "Wiewiórka Basia zebrała na zimę 63 żołędzie. Przez pierwszy miesiąc zimy zjadła 28 z nich. Ile żołędzi zostało wiewiórce w dziupli?", hint: "Musisz obliczyć działanie: 63 - 28.", answers: ["35"] },
+                    { id: 22, text: "Na dużym drzewie siedziały 42 ptaki. Kiedy nadleciał jastrząb, 19 ptaków natychmiast odleciało. Ile ptaków zostało na drzewie?", hint: "Odejmij ptaki, które uciekły: 42 - 19.", answers: ["23"] },
+                    { id: 23, text: "Nad stawem latało 51 ważek. Po kilku godzinach 39 ważek schowało się przed deszczem. Ile ważek wciąż lata nad stawem?", hint: "Wykonaj odejmowanie: 51 - 39.", answers: ["12"] },
+                    { id: 24, text: "W stadzie żubrów były 33 zwierzęta. Latem 18 żubrów odłączyło się, aby poszukać nowego pastwiska. Ile żubrów zostało w starym stadzie?", hint: "Oblicz różnicę: 33 - 18.", answers: ["15"] }
+                ]
+            },
+            {
+                title: "Blok 5: Zadania tekstowe – Zabawki i gry",
+                theory: "<b>Wskazówka:</b> Skup się na liczbach podanych w tekście. Zastanów się, ile elementów ubyło.",
+                tasks: [
+                    { id: 25, text: "Tomek miał w swojej kolekcji 75 klocków LEGO. Do zbudowania wielkiego zamku wykorzystał 29 klocków. Ile wolnych klocków zostało Tomkowi w pudełku?", hint: "Odejmij zużyte klocki: 75 - 29.", answers: ["46"] },
+                    { id: 26, text: "W sklepie z zabawkami stały 84 pluszowe misie. W ciągu weekendu dzieci kupiły 47 misiów. Ile pluszaków zostało na sklepowych półkach?", hint: "Oblicz ile zostało po zakupach: 84 - 47.", answers: ["37"] },
+                    { id: 27, text: "Kasia miała 52 naklejki z pieskami. Podarowała swojej młodszej siostrze 24 naklejki. Ile naklejek ma teraz Kasia?", hint: "Podarowanie komuś czegoś to odejmowanie: 52 - 24.", answers: ["28"] },
+                    { id: 28, text: "W pudełku były 43 kolorowe kulki do gry. Podczas zabawy na podwórku zgubiło się 16 kulek. Ile kulek udało się przynieść z powrotem do domu?", hint: "Odejmij zgubione kulki: 43 - 16.", answers: ["27"] }
+                ]
+            },
+            {
+                title: "Blok 6: Zadania tekstowe – Owoce i słodycze",
+                theory: "<b>Wskazówka:</b> Słodkie zadania też rozwiązujemy za pomocą sprytnego odejmowania z rozmienianiem dziesiątek.",
+                tasks: [
+                    { id: 29, text: "W koszyku leżały 73 truskawki. Babcia zabrała 35 truskawek, żeby zrobić z nich pyszny koktajl. Ile truskawek zostało w koszyku?", hint: "Oblicz: 73 - 35.", answers: ["38"] },
+                    { id: 30, text: "Na tacy było 61 upieczonych przez mamę pierniczków. Dzieci zjadły podwieczorek i zniknęło 25 pierniczków. Ile sztuk zostało na tacy?", hint: "Odejmij zjedzone pierniczki: 61 - 25.", answers: ["36"] },
+                    { id: 31, text: "W sklepie ogrodniczym było 94 kilogramy jabłek. Rano sprzedano 56 kilogramów. Ile kilogramów jabłek zostało w sklepie?", hint: "Wykonaj działanie: 94 - 56.", answers: ["38"] },
+                    { id: 32, text: "Ania miała w torebce 54 żelki. Poczęstowała koleżanki z klasy i oddała im 25 żelków. Ile żelków zostało Ani?", hint: "Odejmij rozdzielone żelki: 54 - 25.", answers: ["29"] }
+                ]
+            },
+            {
+                title: "Blok 7: Zadania tekstowe – Szkoła, książki i podróże",
+                theory: "<b>Wskazówka:</b> Ostatnia prosta! Uważnie wykonaj obliczenia dla końcowych zadań szkolno-podróżniczych.",
+                tasks: [
+                    { id: 33, text: "W bibliotece klasowej były 82 książki przygodowe. W ciągu tygodnia uczniowie wypożyczyli 44 książki. Ile książek zostało na regale?", hint: "Oblicz: 82 - 44.", answers: ["38"] },
+                    { id: 34, text: "Na parkingu szkolnym stało 62 samochody. Po skończonych lekcjach 34 samochody odjechały. Ile aut zostało na parkingu?", hint: "Odejmij samochody, które odjechały: 62 - 34.", answers: ["28"] },
+                    { id: 35, text: "Bartek miał w piórniku 31 kolorowych cienkopisów. Pożyczył kolegom z ławki 12 sztuk. Ile cienkopisów zostało Bartkowi?", hint: "Odejmij pożyczone cienkopisy: 31 - 12.", answers: ["19"] },
+                    { id: 36, text: "W szkolnym konkursie plastycznym brało udział 91 dzieci. Do drugiego etapu przeszło 43 dzieci. Ile dzieci odpadło z konkursu?", hint: "Musisz obliczyć różnicę: 91 - 43.", answers: ["48"] },
+                    { id: 37, text: "W autobusie jechały 74 osoby. Na dużym przystanku w centrum miasta wysiadło 45 pasażerów. Ile osób pojechało autobusem dalej?", hint: "Oblicz: 74 - 45.", answers: ["29"] },
+                    { id: 38, text: "Karolina miała w portfelu 83 złote. W księgarni kupiła piękny notes za 54 złote. Ile pieniędzy zostało Karolinie?", hint: "Odejmij cenę notesu od gotówki Karoliny: 83 - 54.", answers: ["29"] },
+                    { id: 39, text: "W pociągu jadącym nad morze było 51 wolnych miejsc. Na pierwszej stacji wsiadło 23 pasażerów. Ile wolnych miejsc zostało w pociągu?", hint: "Odejmij pasażerów od wolnych miejsc: 51 - 23.", answers: ["28"] },
+                    { id: 40, text: "Na wystawie w sklepie sportowym było 92 rowery. W ciągu miesiąca klienci kupili 63 rowery. Ile rowerów czeka jeszcze na nowych właścicieli?", hint: "Oblicz końcowy wynik: 92 - 63.", answers: ["29"] }
                 ]
             }
         ];
@@ -315,8 +364,8 @@
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                 body: JSON.stringify({
                     access_key: "99356b6c-ab77-4ea0-a3cb-99560d40fafa",
-                    subject: `Wyniki konkursowe klasa 4 (Zestaw 2): ${currentStudent} (${currentClass})`,
-                    from_name: "Trener Olimpijski klasa 4",
+                    subject: `Wyniki konkursowe klasa 3 (Zestaw 2): ${currentStudent} (${currentClass})`,
+                    from_name: "Trener Olimpijski klasa 3",
                     message: finalMessage
                 })
             })
